@@ -1,0 +1,111 @@
+# ══════════════════════════════════════════════════════════════════════════════
+#  RAMCOD — .gitignore
+#  Myoelectric Control Training System
+#  Alonso Martín Díez · Miguel Torres Landaburu · Jorge García Nerín
+#  Biomedical Engineering · UEM 2026
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.installed.cfg
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.eggs/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── MATLAB ────────────────────────────────────────────────────────────────────
+*.asv          # Auto-save files
+*.m~           # Backup files
+*.mex*         # Compiled MEX files
+*.mexw64
+*.mexmaci64
+*.mexa64
+slprj/         # Simulink cache
+*.slxc         # Simulink compiled
+*.autosave     # App Designer autosave
+codegen/       # Code generation output
+
+# ── Arduino / Wokwi build output ──────────────────────────────────────────────
+src/wokwi/build/
+src/wokwi/RAMCOD_wokwi/
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+
+# Keep arduino-cli executable if placed in root (not committed — too large)
+arduino-cli.exe
+arduino-cli
+
+# ── User calibration profiles ─────────────────────────────────────────────────
+# profiles/ directory is tracked but its contents are personal data
+profiles/*.json
+# Keep the directory itself
+!profiles/.gitkeep
+
+# ── IDE & editors ─────────────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/extensions.json
+# Keep Wokwi config
+!.vscode/
+
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+$RECYCLE.BIN/
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# ── Docs build artifacts ──────────────────────────────────────────────────────
+# Keep the .docx in docs/ — it is a deliverable, not a build artifact
+# Exclude any auto-generated exports
+docs/*.pdf
+docs/~$*.docx
+
+# ── Packaging ─────────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar

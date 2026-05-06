@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "author": "Alonso Martin Diez - Biomedical Engineering - UEM 2026",
+  "editor": "wokwi",
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  },
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 200,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 40,
+      "left": 600,
+      "attrs": { "horn": "single" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 60,
+      "left": 30,
+      "attrs": { "value": "0" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot2",
+      "top": 200,
+      "left": 30,
+      "attrs": { "value": "0" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 120,
+      "left": 700,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 160,
+      "left": 700,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    ["pot1:SIG",  "uno:A0",    "#2196F3", ["h40", "v100"]],
+    ["pot1:VCC",  "uno:5V",    "red",     ["h10", "v-10"]],
+    ["pot1:GND",  "uno:GND.1", "black",   ["h10", "v10"]],
+
+    ["pot2:SIG",  "uno:A1",    "#F44336", ["h40", "v80"]],
+    ["pot2:VCC",  "uno:5V",    "red",     ["h10", "v-10"]],
+    ["pot2:GND",  "uno:GND.1", "black",   ["h10", "v10"]],
+
+    ["uno:7",     "servo1:PWM", "orange", ["v-40", "h60"]],
+    ["uno:5V",    "servo1:V+",  "red",    ["h20", "v-80"]],
+    ["uno:GND.2", "servo1:GND", "black",  ["h20", "v-60"]],
+
+    ["uno:13",    "r1:1",       "green",  ["h40", "v-100"]],
+    ["r1:2",      "led1:A",     "green",  ["v-20"]],
+    ["led1:K",    "uno:GND.2",  "black",  ["h-40", "v80"]],
+
+    ["uno:GND.1", "uno:8",  "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:9",  "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:10", "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:11", "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:12", "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:2",  "#999", ["v-10", "h-20"]],
+    ["uno:GND.1", "uno:4",  "#999", ["v-10", "h-20"]]
+  ]
+}

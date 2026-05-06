@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/RAMCOD_wokwi.ino.hex"
+elf = "build/RAMCOD_wokwi.ino.elf"
+rfc2217ServerPort = 4000
